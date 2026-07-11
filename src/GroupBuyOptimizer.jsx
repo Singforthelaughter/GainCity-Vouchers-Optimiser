@@ -493,7 +493,7 @@ export default function GroupBuyOptimizer() {
                   <div className="text-xs font-bold uppercase tracking-widest" style={{ color: MUT }}>
                     History — {history.length} run{history.length > 1 ? "s" : ""}
                   </div>
-                  <button onClick={() => { setHistory([]); setExpandedRun(null); }} className="text-[11px] font-semibold" style={{ color: FAINT }}>
+                  <button onClick={() => { setHistory([]); setExpandedRun(null); setRunCounter(0); }} className="text-[11px] font-semibold" style={{ color: FAINT }}>
                     Clear all
                   </button>
                 </div>

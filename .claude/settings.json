@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Bash(timeout 8 npm run dev -- --port 5183)",
+      "Bash(vercel --version)",
+      "Bash(vercel whoami *)",
+      "Bash(vercel deploy *)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" https://gaincity-vouchers-optimiser.vercel.app)",
+      "Bash(npx --yes playwright --version)"
+    ]
+  }
+}

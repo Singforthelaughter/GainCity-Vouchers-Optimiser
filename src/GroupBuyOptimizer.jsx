@@ -611,6 +611,17 @@ export default function GroupBuyOptimizer() {
           >
             Submit a photo of the Gain City sheet
           </a>
+          <p className="mt-4 text-[11px]" style={{ color: FAINT }}>
+            <a
+              href="https://github.com/Singforthelaughter/GainCity-Vouchers-Optimiser"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline"
+              style={{ color: FAINT }}
+            >
+              View source on GitHub
+            </a>
+          </p>
         </div>
       </div>
     </div>
